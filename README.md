@@ -2,6 +2,11 @@
 
 > Standalone web frontend for [LLM Todo](https://github.com/mayf3/llm-todo) — a local-first task management system powered by LLMs.
 
+Make frontend changes in [LLM Todo’s `web/` directory](https://github.com/mayf3/llm-todo/tree/main/web).
+See [Static frontend](https://github.com/mayf3/llm-todo#static-frontend) to build and verify the archive
+(`--check`) or restore the last working archive with its compatible backend.
+For separate hosting, route `/api/*` to the backend on the same origin. CORS alone cannot redirect requests.
+
 ## Features
 
 - **Task Dashboard** — view and manage all tasks from browser
